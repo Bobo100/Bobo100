@@ -62,11 +62,11 @@ hobbies: ["coding", "gaming", "youtube"]
 ## 🛠️ 最近更新的 repo
 
 <!-- REPOS:START -->
-- [style-explorer](https://github.com/Bobo100/style-explorer) · [Demo](https://style-explorer-henna.vercel.app) — 色票 + 真實網站預覽二合一工具,給沒學過色彩學的人用。即時換色 + WCAG 對比檢查 + 一鍵匯出 CSS/Tailwind。Next.js 16 + Tailwind 4。 <sub>2026-12-04</sub>
-- [youtube-to-your-format-rs](https://github.com/Bobo100/youtube-to-your-format-rs) — 給長輩用的 YouTube 下載 / 轉檔桌面程式(Tauri 2 + Rust) <sub>2026-12-01</sub>
-- [react-firebase-crud](https://github.com/Bobo100/react-firebase-crud) — Firebase資料庫使用：下載資料與回傳資料到collection中 <sub>2026-12-01</sub>
-- [react-redux-new-syntax-example](https://github.com/Bobo100/react-redux-new-syntax-example) — React-Redux 新版寫法範例 <sub>2026-11-21</sub>
-- [react-redux-optimize-example](https://github.com/Bobo100/react-redux-optimize-example) — React-Redux 效能優化範例 <sub>2026-11-21</sub>
+- [react-router-example-02](https://github.com/Bobo100/react-router-example-02) — React Router 範例 02 <sub>2026-12-05</sub>
+- [cra-template-bobo-nextjs](https://github.com/Bobo100/cra-template-bobo-nextjs) — 我的Next.js create app 範本 <sub>2026-12-05</sub>
+- [react-function-lifecycle](https://github.com/Bobo100/react-function-lifecycle) · [Demo](https://bobo100.github.io/react-function-lifecycle/) — Function Component 的 生命週期 <sub>2026-12-05</sub>
+- [canvas-image-enhance](https://github.com/Bobo100/canvas-image-enhance) · [Demo](https://bobo100.github.io/canvas-image-enhance/) — 圖片增強之網頁功能模擬 <sub>2026-12-05</sub>
+- [react-hook-notes](https://github.com/Bobo100/react-hook-notes) · [Demo](https://bobo100.github.io/react-hook-notes/) — React-Hook 介紹 <sub>2026-12-05</sub>
 <!-- REPOS:END -->
 
 ## 📺 Latest YouTube Videos
