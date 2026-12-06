@@ -62,11 +62,11 @@ hobbies: ["coding", "gaming", "youtube"]
 ## 🛠️ 最近更新的 repo
 
 <!-- REPOS:START -->
-- [react-router-example-02](https://github.com/Bobo100/react-router-example-02) — React Router 範例 02 <sub>2026-12-05</sub>
-- [cra-template-bobo-nextjs](https://github.com/Bobo100/cra-template-bobo-nextjs) — 我的Next.js create app 範本 <sub>2026-12-05</sub>
-- [react-function-lifecycle](https://github.com/Bobo100/react-function-lifecycle) · [Demo](https://bobo100.github.io/react-function-lifecycle/) — Function Component 的 生命週期 <sub>2026-12-05</sub>
-- [canvas-image-enhance](https://github.com/Bobo100/canvas-image-enhance) · [Demo](https://bobo100.github.io/canvas-image-enhance/) — 圖片增強之網頁功能模擬 <sub>2026-12-05</sub>
-- [react-hook-notes](https://github.com/Bobo100/react-hook-notes) · [Demo](https://bobo100.github.io/react-hook-notes/) — React-Hook 介紹 <sub>2026-12-05</sub>
+- [face-api-photo-test](https://github.com/Bobo100/face-api-photo-test) — face-api.js的測試練習 <sub>2026-12-06</sub>
+- [react-redux-optimize-example](https://github.com/Bobo100/react-redux-optimize-example) — React-Redux 效能優化範例 <sub>2026-12-06</sub>
+- [firebase-notes](https://github.com/Bobo100/firebase-notes) — Firebase 學習筆記 <sub>2026-12-06</sub>
+- [canvas-image-enhance-nextjs](https://github.com/Bobo100/canvas-image-enhance-nextjs) — 圖片增強網頁(Next.js 版本) <sub>2026-12-06</sub>
+- [spotify-webui-old](https://github.com/Bobo100/spotify-webui-old) — Spotify Web UI 練習(舊版) <sub>2026-12-06</sub>
 <!-- REPOS:END -->
 
 ## 📺 Latest YouTube Videos
