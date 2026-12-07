@@ -72,11 +72,11 @@ hobbies: ["coding", "gaming", "youtube"]
 ## 📺 Latest YouTube Videos
 
 <!-- YOUTUBE:START -->
+- [進擊的巨人３ 把故事玩到結局！這週還有 4 款 PC 新作別錯過｜本週遊戲週報 #8](https://www.youtube.com/watch?v=7zkVYGyYEnI)
 - [勇者鬥惡龍怪物仙境4 換碧安卡與芙蘿拉上陣！這週還有 4 款 PC 遊戲別錯過｜本週遊戲週報 #7](https://www.youtube.com/watch?v=VKh8zeGG5-4)
 - [戰鎚：破曉之戰 4 主打回到初代！這週還有 4 款 PC 新作別錯過｜本週遊戲週報 #6](https://www.youtube.com/watch?v=Y92a1FCzzqk)
 - [一起搬家吧要你跟朋友合力搬家具！這週還有 4 款 PC 新作別錯過｜本週遊戲週報 #5](https://www.youtube.com/watch?v=IR_W17yJQAw)
 - [GTA 6終於要上市!這週還有4款PC新作別錯過｜本週遊戲週報 #4](https://www.youtube.com/watch?v=0JBJ9vBOKOk)
-- [Warhammer Survivors 要上市了！這週還有 4 款 PC 新作別錯過｜本週遊戲週報 #3](https://www.youtube.com/watch?v=A8v7Yf08p4U)
 <!-- YOUTUBE:END -->
 
 <br/>
