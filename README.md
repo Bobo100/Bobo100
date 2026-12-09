@@ -62,11 +62,11 @@ hobbies: ["coding", "gaming", "youtube"]
 ## 🛠️ 最近更新的 repo
 
 <!-- REPOS:START -->
+- [webpack-test](https://github.com/Bobo100/webpack-test) — 測試什麼是Webpack <sub>2026-12-09</sub>
+- [sso-login-homework](https://github.com/Bobo100/sso-login-homework) — SSO login 練習作業 <sub>2026-12-08</sub>
+- [github-actions-react-test](https://github.com/Bobo100/github-actions-react-test) · [Demo](https://bobo100.github.io/github-actions-react-test/) — 測試自動布署功能 <sub>2026-12-08</sub>
 - [youtube-to-your-format-rs](https://github.com/Bobo100/youtube-to-your-format-rs) — 給長輩用的 YouTube 下載 / 轉檔桌面程式(Tauri 2 + Rust) <sub>2026-12-08</sub>
 - [spotify-line-bot](https://github.com/Bobo100/spotify-line-bot) · [Demo](https://spotify-line-bot.vercel.app) — Spotify 控制 + LINE Bot 訊息整合 <sub>2026-12-08</sub>
-- [webpack-typescript-test](https://github.com/Bobo100/webpack-typescript-test) — Webpack TypeScript使用測試 <sub>2026-12-07</sub>
-- [face-api-photo-test](https://github.com/Bobo100/face-api-photo-test) — face-api.js的測試練習 <sub>2026-12-06</sub>
-- [react-redux-optimize-example](https://github.com/Bobo100/react-redux-optimize-example) — React-Redux 效能優化範例 <sub>2026-12-06</sub>
 <!-- REPOS:END -->
 
 ## 📺 Latest YouTube Videos
