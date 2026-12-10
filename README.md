@@ -62,11 +62,11 @@ hobbies: ["coding", "gaming", "youtube"]
 ## 🛠️ 最近更新的 repo
 
 <!-- REPOS:START -->
-- [webpack-test](https://github.com/Bobo100/webpack-test) — 測試什麼是Webpack <sub>2026-12-09</sub>
-- [sso-login-homework](https://github.com/Bobo100/sso-login-homework) — SSO login 練習作業 <sub>2026-12-08</sub>
-- [github-actions-react-test](https://github.com/Bobo100/github-actions-react-test) · [Demo](https://bobo100.github.io/github-actions-react-test/) — 測試自動布署功能 <sub>2026-12-08</sub>
-- [youtube-to-your-format-rs](https://github.com/Bobo100/youtube-to-your-format-rs) — 給長輩用的 YouTube 下載 / 轉檔桌面程式(Tauri 2 + Rust) <sub>2026-12-08</sub>
-- [spotify-line-bot](https://github.com/Bobo100/spotify-line-bot) · [Demo](https://spotify-line-bot.vercel.app) — Spotify 控制 + LINE Bot 訊息整合 <sub>2026-12-08</sub>
+- [scss-sass-notes](https://github.com/Bobo100/scss-sass-notes) — 介紹 SCSS <sub>2026-12-10</sub>
+- [react-redux-async-example](https://github.com/Bobo100/react-redux-async-example) — React-Redux 非同步處理範例 <sub>2026-12-10</sub>
+- [nextjs-homework-01-to-05](https://github.com/Bobo100/nextjs-homework-01-to-05) — 將Homework 01~05 轉移到Next.js上 <sub>2026-12-10</sub>
+- [react-canvas-layer](https://github.com/Bobo100/react-canvas-layer) — 練習用Canvas寫出有圖層概念編輯工具 <sub>2026-12-10</sub>
+- [typescript-notes](https://github.com/Bobo100/typescript-notes) — TypeScript 學習筆記與範例 <sub>2026-12-10</sub>
 <!-- REPOS:END -->
 
 ## 📺 Latest YouTube Videos
