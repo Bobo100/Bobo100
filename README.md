@@ -62,11 +62,11 @@ hobbies: ["coding", "gaming", "youtube"]
 ## 🛠️ 最近更新的 repo
 
 <!-- REPOS:START -->
+- [react-nextjs-intro](https://github.com/Bobo100/react-nextjs-intro) — 介紹 Next.js <sub>2026-12-11</sub>
+- [react-transitions](https://github.com/Bobo100/react-transitions) · [Demo](https://bobo100.github.io/react-transitions/) — 測試各種轉場效果 Test various transition effects <sub>2026-12-11</sub>
+- [json-editor-ui](https://github.com/Bobo100/json-editor-ui) — 開一個前端介面去修改JSON檔案 <sub>2026-12-11</sub>
+- [youtube-converter](https://github.com/Bobo100/youtube-converter) — 為了不太會用電腦的家人，寫一個簡單的功能，讓他可以抓youtube影片並且轉檔 <sub>2026-12-11</sub>
 - [scss-sass-notes](https://github.com/Bobo100/scss-sass-notes) — 介紹 SCSS <sub>2026-12-10</sub>
-- [react-redux-async-example](https://github.com/Bobo100/react-redux-async-example) — React-Redux 非同步處理範例 <sub>2026-12-10</sub>
-- [nextjs-homework-01-to-05](https://github.com/Bobo100/nextjs-homework-01-to-05) — 將Homework 01~05 轉移到Next.js上 <sub>2026-12-10</sub>
-- [react-canvas-layer](https://github.com/Bobo100/react-canvas-layer) — 練習用Canvas寫出有圖層概念編輯工具 <sub>2026-12-10</sub>
-- [typescript-notes](https://github.com/Bobo100/typescript-notes) — TypeScript 學習筆記與範例 <sub>2026-12-10</sub>
 <!-- REPOS:END -->
 
 ## 📺 Latest YouTube Videos
