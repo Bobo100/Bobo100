@@ -62,11 +62,11 @@ hobbies: ["coding", "gaming", "youtube"]
 ## 🛠️ 最近更新的 repo
 
 <!-- REPOS:START -->
-- [canvas-notes](https://github.com/Bobo100/canvas-notes) — 介紹Canvas <sub>2026-12-11</sub>
-- [react-nextjs-intro](https://github.com/Bobo100/react-nextjs-intro) — 介紹 Next.js <sub>2026-12-11</sub>
-- [react-transitions](https://github.com/Bobo100/react-transitions) · [Demo](https://bobo100.github.io/react-transitions/) — 測試各種轉場效果 Test various transition effects <sub>2026-12-11</sub>
-- [json-editor-ui](https://github.com/Bobo100/json-editor-ui) — 開一個前端介面去修改JSON檔案 <sub>2026-12-11</sub>
-- [youtube-converter](https://github.com/Bobo100/youtube-converter) — 為了不太會用電腦的家人，寫一個簡單的功能，讓他可以抓youtube影片並且轉檔 <sub>2026-12-11</sub>
+- [spotify-webui-old](https://github.com/Bobo100/spotify-webui-old) — Spotify Web UI 練習(舊版) <sub>2026-12-13</sub>
+- [human-nextjs-worker](https://github.com/Bobo100/human-nextjs-worker) — human-next.js-worker version 測試human如何使用worker辨識圖片 <sub>2026-12-13</sub>
+- [canvas-paint](https://github.com/Bobo100/canvas-paint) · [Demo](https://bobo100.github.io/canvas-paint/) — 小畫家Online版本練習 <sub>2026-12-13</sub>
+- [react-hook-notes](https://github.com/Bobo100/react-hook-notes) · [Demo](https://bobo100.github.io/react-hook-notes/) — React-Hook 介紹 <sub>2026-12-13</sub>
+- [youtube-converter](https://github.com/Bobo100/youtube-converter) — 為了不太會用電腦的家人，寫一個簡單的功能，讓他可以抓youtube影片並且轉檔 <sub>2026-12-13</sub>
 <!-- REPOS:END -->
 
 ## 📺 Latest YouTube Videos
