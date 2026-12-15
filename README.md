@@ -62,11 +62,11 @@ hobbies: ["coding", "gaming", "youtube"]
 ## 🛠️ 最近更新的 repo
 
 <!-- REPOS:START -->
-- [spotify-webui-old](https://github.com/Bobo100/spotify-webui-old) — Spotify Web UI 練習(舊版) <sub>2026-12-13</sub>
-- [human-nextjs-worker](https://github.com/Bobo100/human-nextjs-worker) — human-next.js-worker version 測試human如何使用worker辨識圖片 <sub>2026-12-13</sub>
-- [canvas-paint](https://github.com/Bobo100/canvas-paint) · [Demo](https://bobo100.github.io/canvas-paint/) — 小畫家Online版本練習 <sub>2026-12-13</sub>
-- [react-hook-notes](https://github.com/Bobo100/react-hook-notes) · [Demo](https://bobo100.github.io/react-hook-notes/) — React-Hook 介紹 <sub>2026-12-13</sub>
-- [youtube-converter](https://github.com/Bobo100/youtube-converter) — 為了不太會用電腦的家人，寫一個簡單的功能，讓他可以抓youtube影片並且轉檔 <sub>2026-12-13</sub>
+- [react-scroll-animation](https://github.com/Bobo100/react-scroll-animation) · [Demo](https://bobo100.github.io/react-scroll-animation/) — 測試各種滑鼠滾輪動畫 <sub>2026-12-14</sub>
+- [react-redux-async-example](https://github.com/Bobo100/react-redux-async-example) — React-Redux 非同步處理範例 <sub>2026-12-14</sub>
+- [react-class-lifecycle](https://github.com/Bobo100/react-class-lifecycle) — Class Component 的 生命週期 <sub>2026-12-14</sub>
+- [website-thumbnails](https://github.com/Bobo100/website-thumbnails) — 製作自己的網頁縮圖書籤 <sub>2026-12-14</sub>
+- [black-desert-tool](https://github.com/Bobo100/black-desert-tool) · [Demo](https://bobo100.github.io/black-desert-tool/) — 自己方便使用的黑沙工具 <sub>2026-12-14</sub>
 <!-- REPOS:END -->
 
 ## 📺 Latest YouTube Videos
