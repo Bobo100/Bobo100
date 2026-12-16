@@ -62,11 +62,11 @@ hobbies: ["coding", "gaming", "youtube"]
 ## 🛠️ 最近更新的 repo
 
 <!-- REPOS:START -->
-- [react-scroll-animation](https://github.com/Bobo100/react-scroll-animation) · [Demo](https://bobo100.github.io/react-scroll-animation/) — 測試各種滑鼠滾輪動畫 <sub>2026-12-14</sub>
-- [react-redux-async-example](https://github.com/Bobo100/react-redux-async-example) — React-Redux 非同步處理範例 <sub>2026-12-14</sub>
-- [react-class-lifecycle](https://github.com/Bobo100/react-class-lifecycle) — Class Component 的 生命週期 <sub>2026-12-14</sub>
-- [website-thumbnails](https://github.com/Bobo100/website-thumbnails) — 製作自己的網頁縮圖書籤 <sub>2026-12-14</sub>
-- [black-desert-tool](https://github.com/Bobo100/black-desert-tool) · [Demo](https://bobo100.github.io/black-desert-tool/) — 自己方便使用的黑沙工具 <sub>2026-12-14</sub>
+- [react-redux-optimize-example](https://github.com/Bobo100/react-redux-optimize-example) — React-Redux 效能優化範例 <sub>2026-12-16</sub>
+- [firebase-notes](https://github.com/Bobo100/firebase-notes) — Firebase 學習筆記 <sub>2026-12-16</sub>
+- [react-redux-async-example](https://github.com/Bobo100/react-redux-async-example) — React-Redux 非同步處理範例 <sub>2026-12-16</sub>
+- [react-redux-new-syntax-example](https://github.com/Bobo100/react-redux-new-syntax-example) — React-Redux 新版寫法範例 <sub>2026-12-16</sub>
+- [todos-shopping-cart-homework](https://github.com/Bobo100/todos-shopping-cart-homework) — 兩個功能，一個Todos，一個Shopping Cart <sub>2026-12-16</sub>
 <!-- REPOS:END -->
 
 ## 📺 Latest YouTube Videos
