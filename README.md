@@ -62,11 +62,11 @@ hobbies: ["coding", "gaming", "youtube"]
 ## 🛠️ 最近更新的 repo
 
 <!-- REPOS:START -->
-- [react-redux-optimize-example](https://github.com/Bobo100/react-redux-optimize-example) — React-Redux 效能優化範例 <sub>2026-12-16</sub>
-- [firebase-notes](https://github.com/Bobo100/firebase-notes) — Firebase 學習筆記 <sub>2026-12-16</sub>
-- [react-redux-async-example](https://github.com/Bobo100/react-redux-async-example) — React-Redux 非同步處理範例 <sub>2026-12-16</sub>
-- [react-redux-new-syntax-example](https://github.com/Bobo100/react-redux-new-syntax-example) — React-Redux 新版寫法範例 <sub>2026-12-16</sub>
-- [todos-shopping-cart-homework](https://github.com/Bobo100/todos-shopping-cart-homework) — 兩個功能，一個Todos，一個Shopping Cart <sub>2026-12-16</sub>
+- [react-firebase-crud](https://github.com/Bobo100/react-firebase-crud) — Firebase資料庫使用：下載資料與回傳資料到collection中 <sub>2026-12-16</sub>
+- [create-post-homework](https://github.com/Bobo100/create-post-homework) · [Demo](https://bobo100.github.io/create-post-homework/) — (作業03) Homework-03-Create-Post <sub>2026-12-16</sub>
+- [image-zoom-homework](https://github.com/Bobo100/image-zoom-homework) · [Demo](https://bobo100.github.io/image-zoom-homework/) — (作業05) Homework-05-Image-Zoom-In-Out <sub>2026-12-16</sub>
+- [react-function-lifecycle](https://github.com/Bobo100/react-function-lifecycle) · [Demo](https://bobo100.github.io/react-function-lifecycle/) — Function Component 的 生命週期 <sub>2026-12-16</sub>
+- [json-editor-ui](https://github.com/Bobo100/json-editor-ui) — 開一個前端介面去修改JSON檔案 <sub>2026-12-16</sub>
 <!-- REPOS:END -->
 
 ## 📺 Latest YouTube Videos
