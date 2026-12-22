@@ -62,11 +62,11 @@ hobbies: ["coding", "gaming", "youtube"]
 ## 🛠️ 最近更新的 repo
 
 <!-- REPOS:START -->
-- [canvas-notes](https://github.com/Bobo100/canvas-notes) — 介紹Canvas <sub>2026-12-19</sub>
-- [black-desert-tool](https://github.com/Bobo100/black-desert-tool) · [Demo](https://bobo100.github.io/black-desert-tool/) — 自己方便使用的黑沙工具 <sub>2026-12-19</sub>
-- [react-firebase-crud](https://github.com/Bobo100/react-firebase-crud) — Firebase資料庫使用：下載資料與回傳資料到collection中 <sub>2026-12-16</sub>
-- [create-post-homework](https://github.com/Bobo100/create-post-homework) · [Demo](https://bobo100.github.io/create-post-homework/) — (作業03) Homework-03-Create-Post <sub>2026-12-16</sub>
-- [image-zoom-homework](https://github.com/Bobo100/image-zoom-homework) · [Demo](https://bobo100.github.io/image-zoom-homework/) — (作業05) Homework-05-Image-Zoom-In-Out <sub>2026-12-16</sub>
+- [spotify-webui-old](https://github.com/Bobo100/spotify-webui-old) — Spotify Web UI 練習(舊版) <sub>2026-12-22</sub>
+- [react-scroll-animation](https://github.com/Bobo100/react-scroll-animation) · [Demo](https://bobo100.github.io/react-scroll-animation/) — 測試各種滑鼠滾輪動畫 <sub>2026-12-22</sub>
+- [todos-shopping-cart-homework](https://github.com/Bobo100/todos-shopping-cart-homework) — 兩個功能，一個Todos，一個Shopping Cart <sub>2026-12-22</sub>
+- [react-canvas-layer](https://github.com/Bobo100/react-canvas-layer) — 練習用Canvas寫出有圖層概念編輯工具 <sub>2026-12-22</sub>
+- [canvas-image-enhance-nextjs](https://github.com/Bobo100/canvas-image-enhance-nextjs) — 圖片增強網頁(Next.js 版本) <sub>2026-12-22</sub>
 <!-- REPOS:END -->
 
 ## 📺 Latest YouTube Videos
