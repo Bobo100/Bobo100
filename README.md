@@ -52,11 +52,11 @@ hobbies: ["coding", "gaming", "youtube"]
 ## ✍️ 最新文章
 
 <!-- BLOG:START -->
+- [1000萬人都說有效的輕鬆戒菸法 Allen Carr&#39;s Easy Way To Stop Smoking](https://bobo100.dev/book/1000%E8%90%AC%E4%BA%BA%E9%83%BD%E8%AA%AA%E6%9C%89%E6%95%88%E7%9A%84%E8%BC%95%E9%AC%86%E6%88%92%E8%8F%B8%E6%B3%95-allen-carrs-easy-way-to-stop-smoking)
 - [人慈 - 橫跨二十萬年的人性旅程,用更好的視角看待自己 Humankind- A Hopeful History](https://bobo100.dev/book/%E4%BA%BA%E6%85%88-%E6%A9%AB%E8%B7%A8%E4%BA%8C%E5%8D%81%E8%90%AC%E5%B9%B4%E7%9A%84%E4%BA%BA%E6%80%A7%E6%97%85%E7%A8%8B-%E7%94%A8%E6%9B%B4%E5%A5%BD%E7%9A%84%E8%A6%96%E8%A7%92%E7%9C%8B%E5%BE%85%E8%87%AA%E5%B7%B1-humankind-a-hopeful-history)
 - [書庫「皮膚」設計：書脊書架&lpar;bookshelf spine&rpar;與暖色 editorial](https://bobo100.dev/learning/%E6%9B%B8%E5%BA%AB%E7%9A%AE%E8%86%9A-bookshelf-spine-%E8%88%87-warm-editorial)
 - [Async function-Await 函式](https://bobo100.dev/learning/async-function-await-%E5%87%BD%E5%BC%8F)
 - [throw Error用法](https://bobo100.dev/learning/throw-error%E7%94%A8%E6%B3%95)
-- [TypeScript 特性 - Interface](https://bobo100.dev/learning/typescript-%E7%89%B9%E6%80%A7-interface)
 <!-- BLOG:END -->
 
 ## 🛠️ 最近更新的 repo
