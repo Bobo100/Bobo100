@@ -62,11 +62,11 @@ hobbies: ["coding", "gaming", "youtube"]
 ## 🛠️ 最近更新的 repo
 
 <!-- REPOS:START -->
+- [arknights-gacha-sim](https://github.com/Bobo100/arknights-gacha-sim) · [Demo](https://bobo100.github.io/arknights-gacha-sim/) — Arknights simulate card draw 明日方舟抽卡模擬 <sub>2026-12-22</sub>
 - [spotify-webui-old](https://github.com/Bobo100/spotify-webui-old) — Spotify Web UI 練習(舊版) <sub>2026-12-22</sub>
 - [react-scroll-animation](https://github.com/Bobo100/react-scroll-animation) · [Demo](https://bobo100.github.io/react-scroll-animation/) — 測試各種滑鼠滾輪動畫 <sub>2026-12-22</sub>
 - [todos-shopping-cart-homework](https://github.com/Bobo100/todos-shopping-cart-homework) — 兩個功能，一個Todos，一個Shopping Cart <sub>2026-12-22</sub>
 - [react-canvas-layer](https://github.com/Bobo100/react-canvas-layer) — 練習用Canvas寫出有圖層概念編輯工具 <sub>2026-12-22</sub>
-- [canvas-image-enhance-nextjs](https://github.com/Bobo100/canvas-image-enhance-nextjs) — 圖片增強網頁(Next.js 版本) <sub>2026-12-22</sub>
 <!-- REPOS:END -->
 
 ## 📺 Latest YouTube Videos
