@@ -62,11 +62,11 @@ hobbies: ["coding", "gaming", "youtube"]
 ## 🛠️ 最近更新的 repo
 
 <!-- REPOS:START -->
-- [react-firebase-crud](https://github.com/Bobo100/react-firebase-crud) — Firebase資料庫使用：下載資料與回傳資料到collection中 <sub>2026-12-26</sub>
-- [webpack-typescript-test](https://github.com/Bobo100/webpack-typescript-test) — Webpack TypeScript使用測試 <sub>2026-12-23</sub>
-- [arknights-gacha-sim](https://github.com/Bobo100/arknights-gacha-sim) · [Demo](https://bobo100.github.io/arknights-gacha-sim/) — Arknights simulate card draw 明日方舟抽卡模擬 <sub>2026-12-22</sub>
-- [spotify-webui-old](https://github.com/Bobo100/spotify-webui-old) — Spotify Web UI 練習(舊版) <sub>2026-12-22</sub>
-- [react-scroll-animation](https://github.com/Bobo100/react-scroll-animation) · [Demo](https://bobo100.github.io/react-scroll-animation/) — 測試各種滑鼠滾輪動畫 <sub>2026-12-22</sub>
+- [typescript-notes](https://github.com/Bobo100/typescript-notes) — TypeScript 學習筆記與範例 <sub>2026-12-27</sub>
+- [nextjs-homework-01-to-05](https://github.com/Bobo100/nextjs-homework-01-to-05) — 將Homework 01~05 轉移到Next.js上 <sub>2026-12-27</sub>
+- [webpack-test](https://github.com/Bobo100/webpack-test) — 測試什麼是Webpack <sub>2026-12-27</sub>
+- [black-desert-tool](https://github.com/Bobo100/black-desert-tool) · [Demo](https://bobo100.github.io/black-desert-tool/) — 自己方便使用的黑沙工具 <sub>2026-12-27</sub>
+- [spotify-line-bot](https://github.com/Bobo100/spotify-line-bot) · [Demo](https://spotify-line-bot.vercel.app) — Spotify 控制 + LINE Bot 訊息整合 <sub>2026-12-26</sub>
 <!-- REPOS:END -->
 
 ## 📺 Latest YouTube Videos
