@@ -62,11 +62,11 @@ hobbies: ["coding", "gaming", "youtube"]
 ## 🛠️ 最近更新的 repo
 
 <!-- REPOS:START -->
+- [face-api-photo-test](https://github.com/Bobo100/face-api-photo-test) — face-api.js的測試練習 <sub>2026-12-28</sub>
+- [react-redux-new-syntax-example](https://github.com/Bobo100/react-redux-new-syntax-example) — React-Redux 新版寫法範例 <sub>2026-12-27</sub>
+- [react-redux-notes](https://github.com/Bobo100/react-redux-notes) — React-Redux 介紹 <sub>2026-12-27</sub>
 - [typescript-notes](https://github.com/Bobo100/typescript-notes) — TypeScript 學習筆記與範例 <sub>2026-12-27</sub>
 - [nextjs-homework-01-to-05](https://github.com/Bobo100/nextjs-homework-01-to-05) — 將Homework 01~05 轉移到Next.js上 <sub>2026-12-27</sub>
-- [webpack-test](https://github.com/Bobo100/webpack-test) — 測試什麼是Webpack <sub>2026-12-27</sub>
-- [black-desert-tool](https://github.com/Bobo100/black-desert-tool) · [Demo](https://bobo100.github.io/black-desert-tool/) — 自己方便使用的黑沙工具 <sub>2026-12-27</sub>
-- [spotify-line-bot](https://github.com/Bobo100/spotify-line-bot) · [Demo](https://spotify-line-bot.vercel.app) — Spotify 控制 + LINE Bot 訊息整合 <sub>2026-12-26</sub>
 <!-- REPOS:END -->
 
 ## 📺 Latest YouTube Videos
