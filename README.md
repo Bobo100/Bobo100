@@ -62,11 +62,11 @@ hobbies: ["coding", "gaming", "youtube"]
 ## 🛠️ 最近更新的 repo
 
 <!-- REPOS:START -->
-- [face-api-photo-test](https://github.com/Bobo100/face-api-photo-test) — face-api.js的測試練習 <sub>2026-12-28</sub>
-- [react-redux-new-syntax-example](https://github.com/Bobo100/react-redux-new-syntax-example) — React-Redux 新版寫法範例 <sub>2026-12-27</sub>
-- [react-redux-notes](https://github.com/Bobo100/react-redux-notes) — React-Redux 介紹 <sub>2026-12-27</sub>
-- [typescript-notes](https://github.com/Bobo100/typescript-notes) — TypeScript 學習筆記與範例 <sub>2026-12-27</sub>
-- [nextjs-homework-01-to-05](https://github.com/Bobo100/nextjs-homework-01-to-05) — 將Homework 01~05 轉移到Next.js上 <sub>2026-12-27</sub>
+- [canvas-paint](https://github.com/Bobo100/canvas-paint) · [Demo](https://bobo100.github.io/canvas-paint/) — 小畫家Online版本練習 <sub>2026-12-30</sub>
+- [react-hook-notes](https://github.com/Bobo100/react-hook-notes) · [Demo](https://bobo100.github.io/react-hook-notes/) — React-Hook 介紹 <sub>2026-12-30</sub>
+- [canvas-image-enhance](https://github.com/Bobo100/canvas-image-enhance) · [Demo](https://bobo100.github.io/canvas-image-enhance/) — 圖片增強之網頁功能模擬 <sub>2026-12-30</sub>
+- [human-nextjs-worker](https://github.com/Bobo100/human-nextjs-worker) — human-next.js-worker version 測試human如何使用worker辨識圖片 <sub>2026-12-30</sub>
+- [sso-login-homework](https://github.com/Bobo100/sso-login-homework) — SSO login 練習作業 <sub>2026-12-30</sub>
 <!-- REPOS:END -->
 
 ## 📺 Latest YouTube Videos
