@@ -62,11 +62,11 @@ hobbies: ["coding", "gaming", "youtube"]
 ## 🛠️ 最近更新的 repo
 
 <!-- REPOS:START -->
+- [cra-template-bobo-nextjs](https://github.com/Bobo100/cra-template-bobo-nextjs) — 我的Next.js create app 範本 <sub>2026-12-31</sub>
 - [react-class-lifecycle](https://github.com/Bobo100/react-class-lifecycle) — Class Component 的 生命週期 <sub>2026-12-30</sub>
 - [scss-sass-notes](https://github.com/Bobo100/scss-sass-notes) — 介紹 SCSS <sub>2026-12-30</sub>
 - [react-router-notes](https://github.com/Bobo100/react-router-notes) — React中的Router介紹 <sub>2026-12-30</sub>
 - [react-redux-async-example](https://github.com/Bobo100/react-redux-async-example) — React-Redux 非同步處理範例 <sub>2026-12-30</sub>
-- [react-nextjs-intro](https://github.com/Bobo100/react-nextjs-intro) — 介紹 Next.js <sub>2026-12-30</sub>
 <!-- REPOS:END -->
 
 ## 📺 Latest YouTube Videos
